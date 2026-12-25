@@ -24,11 +24,11 @@ python3 presentation.py\
 
 ##担当表\
 メンバー　担当機能　　　　　　　関数名　　　　ブランチ　　　　　　　reviewer\
-坂上心優　金額の入力・検証　　　input_yen()  feature-input-yen   小林千咲\
-小橋大悟　割り勘計算　　　　　　split_yen()  feature_split-yen   坂上心優\
-小林千咲　ドル換算（固定レート）yen_to_usd() feature-yen-to-usd  小橋大吾\
+坂上心優　金額の入力・検証　　　input_yen()  feature-input-yen      小林千咲\
+小橋大悟　割り勘計算　　　　　　split_yen()  feature_split-yen      坂上心優\
+小林千咲　ドル換算（固定レート）yen_to_usd() feature-yen-to-usd     小橋大吾\
 
-# 進め方(後で消します)\
+# 進め方(後で消します)
 まずAを進めてmergeするのでそれを確認してB、Cを進めてください\
 1/8の授業後集まって確認してからB、Cをmergeします\
 それまでにB、Cを担当する人は完成させておいてください\
